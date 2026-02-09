@@ -1,5 +1,5 @@
 REM RoboCopy files to Line 1 computers in each Plant
-REM or RoboCopy to each line PC in the plant from Line 1
+REM and RoboCopy From each line 1 PC to the other PCs in the plant
 REM 
 REM 
 REM Set Source folder full path
